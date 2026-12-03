@@ -1,0 +1,15 @@
+# Copia esto como .gitignore en cada repo
+.env
+*.key
+*.pem
+*token*
+secrets*
+respuestas_base*
+MI_CV_BASE*
+perfil_maestro*
+CVS_GENERADOS/
+VACANTES_PROCESADAS/
+*.pdf
+__pycache__/
+.ipynb_checkpoints/
+.env
